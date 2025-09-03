@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: linear-gradient(to right, #1a202c, #2d3748); 
+            font-family: 'Inter', sans-serif; 
+            margin: 0;
+            padding: 0;
+            color: #f5f9fc; 
+            line-height: 1.9;
+            /* display: flex; */
+            align-content: space-around;
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh; 
+        }
+
+        /* Contenedor del formulario */
+        .contacto {
+            width: 90%; /* Ancho responsivo */
+            max-width: 600px; /* Ancho máximo para pantallas grandes */
+            margin: 20px auto; /* Centra el div 'contacto' horizontalmente con margen superior/inferior */
+            padding: 20px;
+            background-color: #292929;
+            border-radius: 10px; /* Se agregó 'px' a la unidad */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Sombra mejorada */
+            text-align: center;
+        }
+
+        .contacto h2 {
+            margin-bottom: 10px; /* Ajustado el margen para mejor espaciado */
+            text-align: center;
+            font-size: 1.875rem; /* Tailwind h2 equivalent */
+        }
+
+        .contacto p {
+            margin-bottom: 20px;
+            font-size: 1rem; /* Tailwind p equivalent */
+        }
+
+        /* Estilos del formulario en sí */
+        form {
+            /* Para centrar el formulario dentro de .contacto */
+            margin: 0 auto; /* Importante: esto centrará el formulario */
+            width: 100%; /* El formulario ocupará todo el ancho disponible en su contenedor */
+            max-width: 400px; /* Limita el ancho del formulario para que no se extienda demasiado */
+            display: flex; /* Usamos flexbox para organizar los elementos internos */
+            flex-direction: column; /* Apila los elementos verticalmente */
+            align-items: center; /* Centra los elementos hijos horizontalmente */
+        }
+
+        form .dato {
+            margin-bottom: 15px;
+            width: 100%; /* Asegura que el contenedor del input ocupe todo el ancho */
+        }
+
+        form .dato label {
+            display: block;
+            margin-bottom: 8px; /* Reducido el margen para mejor espaciado */
+            font-weight: bold;
+            text-align: left; /* Alinea el label a la izquierda si es necesario */
+        }
+
+        form .dato input {
+            background-color: #555454;
+            width: 100%; /* Ocupa el 100% del ancho del 'dato' */
+            padding: 11px;
+            font-size: 14px;
+            border: 1px solid rgb(149, 144, 144);
+            border-radius: 5px;
+            box-sizing: border-box;
+            color: #f5f9fc; /* Color de texto para el input */
+        }
+
+        /* Estilos para el botón de recuperar */
+        .recupera, .seguir {
+            display: block;
+            width: 100%; /* Ocupa el 100% del ancho del formulario */
+            padding: 10px; /* Aumentado el padding para mejor interactividad */
+            font-size: 1rem;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-bottom: 15px; /* Espaciado entre botones */
+            transition: background-color 0.3s ease; /* Transición suave al hover */
+        }
+
+        .recupera {
+            background-color: transparent; /* Fondo transparente para el enlace */
+            color: #49A3F2;
+            text-align: left;
+        }
+
+        .recupera:hover {
+            text-decoration: underline; /* Subrayado al pasar el ratón */
+        }
+
+        .seguir {
+            background-color: #399ef6;
+            color: #f3f4f6;
+        }
+
+        form .seguir:hover {
+            background-color: rgb(81, 153, 246);
+        }
+
+        /* Ajustes para el texto de "Crear una cuenta" */
+        .crear-cuenta {
+            font-size: 0.875rem; /* Tailwind text-sm equivalent */
+            color: #f5f9fc;
+            margin-top: 10px; /* Espaciado superior */
+        }
+
+        .crear-cuenta a {
+            color: #49A3F2;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .crear-cuenta a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section class="contacto">
+            <img src="img/logo.jpg" alt="Logo de Microsoft" class="mx-auto h-8 mb-4">
+            <h2>Iniciar sesión</h2>
+            <p>Usar su cuenta de Microsoft</p>
+            <form action="#" method="post"> 
+                <div class="dato">
+                    <label for="Usuario" class="sr-only">Correo electrónico o número de teléfono</label>
+                    <input type="text" id="Usuario" name="Usuario" placeholder="Correo electrónico o número de teléfono" required>
+                </div>
+                <button class="recupera" type="button">¿Olvidaste tu nombre de usuario?</button> 
+                <button class="seguir" type="submit">Siguiente</button> 
+                <div class="crear-cuenta">
+                    ¿Es nuevo en Microsoft? <a href="#">Crear una cuenta</a>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
